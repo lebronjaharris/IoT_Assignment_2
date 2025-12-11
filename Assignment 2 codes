@@ -1,0 +1,116 @@
+"""
+Assignment 2 
+"""
+
+
+# 1.
+def hype_it_up(word):
+    # This adds big excitement around the word because hype is fun
+    return f"!!! {word} !!!"
+
+print(hype_it_up("Python"))
+
+
+# 2.
+def reverse_and_celebrate(words):
+    # First we flip the list backwards
+    reversed_words = words[::-1]
+    # Then we put an exclamation mark on each word because it's exciting
+    celebrated = [w + "!" for w in reversed_words]
+    return celebrated
+
+print(reverse_and_celebrate(["Python", "is", "fun"]))
+
+
+# 3.
+animal_emojis = {
+    "cat": "🐱",
+    "dog": "🐶",
+    "lion": "🦁",
+    "cow": "🐮"
+}
+
+def animal_to_emoji(animal):
+    # If the animal exists we show its emoji, if not we show a confused face
+    return animal_emojis.get(animal, "❓")
+
+print(animal_to_emoji("dog"))
+print(animal_to_emoji("duck"))
+
+
+# 4.
+def magic_number(a, b, c):
+    # We add the first two numbers, then multiply by the last one
+    return (a + b) * c
+
+print(magic_number(2, 4, 7))
+
+
+# 5.
+def weather_message(temp):
+    # If it's hotter than 20, it's warm
+    if temp > 20:
+        return "It's warm outside!"
+    # If it's not, then it’s cold
+    else:
+        return "It's cold outside!"
+
+print(weather_message(25))
+print(weather_message(10))
+
+
+# 6.
+def countdown_blastoff(n):
+    result = ""
+    # We start at the number and go down until we reach 1
+    for i in range(n, 0, -1):
+        result += str(i) + "... "
+    # Then we finally shout blastoff because rockets are awesome
+    result += "Blastoff!"
+    return result
+
+print(countdown_blastoff(3))
+
+
+# 7.
+def name_badge(name):
+    # This makes the name look important with brackets around it
+    badge = f"[[[{name}]]]"
+    return badge
+
+print(name_badge("Alice"))
+print(name_badge("Bob"))
+
+
+# 8.
+def apply_function(func, items):
+    # We use the function on every item in the list
+    result = [func(x) for x in items]
+    # Then we join them together with commas so it looks nice
+    return ", ".join(result)
+
+print(apply_function(str.upper, ["hello", "world", "python"]))
+
+
+# 9.
+def safe_divide(a, b):
+    # If you try to divide by zero the universe explodes, so we stop you
+    if b == 0:
+        return "Error: Cannot divide by zero"
+    # Otherwise we just divide like normal
+    return a / b
+
+print(safe_divide(10, 2))
+print(safe_divide(5, 0))
+
+
+# 10.
+def remove_duplicates(items):
+    # A set removes repeats because it doesn't like copies
+    unique = set(items)
+    # Then we sort the numbers so they look neat
+    sorted_unique = [str(x) for x in sorted(unique)]
+    # Finally we squish them together with dashes
+    return "-".join(sorted_unique)
+
+print(remove_duplicates([3, 1, 4, 1, 5, 9, 2, 6, 5]))
